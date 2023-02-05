@@ -20,3 +20,4 @@
 
 * [playlist in English](https://www.youtube.com/playlist?list=PLX2044Ew-UVVv31a0-Qn3dA6Sd_-NyA1n)
 * [emacs cheat sheet ](https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf)
+* [Remap the Dreaded Caps Lock Key without Software](https://www.youtube.com/watch?v=PlPoG7MAt_g)
