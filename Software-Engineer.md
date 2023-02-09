@@ -1,4 +1,6 @@
 
+## Shell 
+*[Arabic playlist](https://www.youtube.com/watch?v=MfJUKc11Nqg&list=PLLHk9TDJK7kqX8OpOLMIR8U5to6EJNlJd)
 ## Software Configuration Management:
  SWCM is the Heart of Your SDLC
 * [markdown-cheatsheet](https://enterprise.github.com/downloads/en/markdown-cheatsheet.pdf)
