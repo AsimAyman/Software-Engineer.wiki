@@ -26,3 +26,15 @@
 * [Remap the Dreaded Caps Lock Key without Software](https://www.youtube.com/watch?v=PlPoG7MAt_g)
 ## vi:
 *[vi video](https://www.youtube.com/watch?v=HUGSdVYr_Ic)
+## C
+       • Basic
+       • Functions
+       • Pointers
+       • Data Structures
+                o Singly Linked Lists
+                o Arrays
+***
+
+* [Everything you need to know to start with C.pdf](https://intranet.alxswe.com/rltoken/8zpFqe7xb3eRZGK3WferKg)
+* [“C” Programming Language: Brian Kernighan](https://www.youtube.com/watch?v=de2Hsvxaf8M)
+
