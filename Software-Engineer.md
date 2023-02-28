@@ -40,5 +40,6 @@
 * [Compiler, Assemble](https://www.youtube.com/watch?v=sv1Bpk4sBfI)
 * [interpreter vs compiler](https://www.youtube.com/watch?v=3iLUls6Z_tw)
 * [Why C Programming Is Awesome](https://www.youtube.com/watch?v=smGalmxPVYc)
+* [Learning to Program in C](https://www.youtube.com/watch?v=smGalmxPVYc)
 
 
