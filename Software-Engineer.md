@@ -40,6 +40,8 @@
 * [Compiler, Assemble](https://www.youtube.com/watch?v=sv1Bpk4sBfI)
 * [interpreter vs compiler](https://www.youtube.com/watch?v=3iLUls6Z_tw)
 * [Why C Programming Is Awesome](https://www.youtube.com/watch?v=smGalmxPVYc)
-* [Learning to Program in C](https://www.youtube.com/watch?v=smGalmxPVYc)
-
-
+* [Learning to Program in C](https://www.youtube.com/watch?v=rk2fK2IIiiQ&list=PLkB3phqR3X40reMCBYSoNUPbDvM4kybMs)
+* [Compiling, assembling, and linking](https://www.youtube.com/watch?v=N2y6csonII4)
+* [Understanding C program Compilation Process](https://www.youtube.com/watch?v=VDslRumKvRA)
+* [Why is C language more efficient](http://harmful.cat-v.org/software/c++/linus)
+* [Linus Torvalds on C vs. C++](https://intranet.alxswe.com/rltoken/JrokM8Pk6bd9wPqQvEfSAA) 
