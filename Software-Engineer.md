@@ -53,4 +53,5 @@
     • Relations
     • Graph theory 
     • Functions
+* [Discrete Mathematics for Computer Science](https://www.youtube.com/watch?v=q4L-wUF3yig)
        
