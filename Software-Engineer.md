@@ -1,4 +1,3 @@
-
 ## Shell 
 *[Arabic playlist](https://www.youtube.com/watch?v=MfJUKc11Nqg&list=PLLHk9TDJK7kqX8OpOLMIR8U5to6EJNlJd)
 *[o](http://linuxcommand.org/lc3_lts0070.php)
@@ -45,3 +44,13 @@
 * [Understanding C program Compilation Process](https://www.youtube.com/watch?v=VDslRumKvRA)
 * [Why is C language more efficient](http://harmful.cat-v.org/software/c++/linus)
 * [Linus Torvalds on C vs. C++](https://intranet.alxswe.com/rltoken/JrokM8Pk6bd9wPqQvEfSAA) 
+###
+## C++
+###
+## Discrete Mathematics
+    • Set theory
+    • Fundamentals of logic
+    • Relations
+    • Graph theory 
+    • Functions
+       
