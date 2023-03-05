@@ -54,4 +54,6 @@
     • Graph theory 
     • Functions
 * [Discrete Mathematics for Computer Science](https://www.youtube.com/watch?v=q4L-wUF3yig)
+* [Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, etc)](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS)
+* [Middle School Math](https://www.youtube.com/watch?v=fes92vSBTg4&list=PLmdFyQYShrjfi7EeDyHxr0jhoPXEOlFX0&index=1)
        
