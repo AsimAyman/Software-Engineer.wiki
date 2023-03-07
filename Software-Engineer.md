@@ -33,6 +33,7 @@
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
+* [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)]
 * [codingground](https://www.tutorialspoint.com/codingground.htm)
 * [Everything you need to know to start with C.pdf](https://intranet.alxswe.com/rltoken/8zpFqe7xb3eRZGK3WferKg)
 * [“C” Programming Language: Brian Kernighan](https://www.youtube.com/watch?v=de2Hsvxaf8M)
