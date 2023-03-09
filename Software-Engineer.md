@@ -30,6 +30,7 @@
        • Basic
        • Functions
        • Pointers
+       • Recursion
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
@@ -45,6 +46,7 @@
 * [Understanding C program Compilation Process](https://www.youtube.com/watch?v=VDslRumKvRA)
 * [Why is C language more efficient](http://harmful.cat-v.org/software/c++/linus)
 * [Linus Torvalds on C vs. C++](https://intranet.alxswe.com/rltoken/JrokM8Pk6bd9wPqQvEfSAA) 
+* [Recursion, introduction](https://intranet.alxswe.com/rltoken/dzZB83Hm3lO7dScjhebAxw)]\
 ###
 ## C++
 ###
