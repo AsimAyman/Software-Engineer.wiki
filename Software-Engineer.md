@@ -1,6 +1,6 @@
 ## Shell 
 *[Arabic playlist](https://www.youtube.com/watch?v=MfJUKc11Nqg&list=PLLHk9TDJK7kqX8OpOLMIR8U5to6EJNlJd)
-*[IO](http://linuxcommand.org/lc3_lts0070.php)
+* [IO](http://linuxcommand.org/lc3_lts0070.php)
 ## Software Configuration Management:
  SWCM is the Heart of Your SDLC
 * [markdown-cheatsheet](https://enterprise.github.com/downloads/en/markdown-cheatsheet.pdf)
@@ -11,8 +11,8 @@
 * [github visualizing](https://git-school.github.io/visualizing-git/)
 * [github learn with visualizing](https://learngitbranching.js.org/)
 
-
-## Emacs:
+###
+## Emacs
 
 * [A Guided Tour of Emacs](https://www.gnu.org/software/emacs/tour/)
 
