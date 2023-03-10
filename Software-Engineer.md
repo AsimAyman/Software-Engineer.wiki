@@ -62,7 +62,11 @@
 * [while loop in C](https://intranet.alxswe.com/rltoken/mwx2_bj3gIFEgCqdwdTp4w)
 * [While loop](https://intranet.alxswe.com/rltoken/MW4Ob-6JLWt7Zn6vZ0EsBw)
 * [How to Pass Command Line Arguments using Visual Studio](https://www.youtube.com/watch?v=O5nJJwSXLCc)
-
+* [Arguments to main](https://intranet.alxswe.com/rltoken/Jip_nI4tv2ybQZ-jV3fqJg)
+* [argc and argv](https://intranet.alxswe.com/rltoken/31aLwv8qsXuiUZrOk9Djqg)
+* [What do argc and argv mean?](https://intranet.alxswe.com/rltoken/A0pzqslB6Z3Y3OV3hJQ6Tw)
+* [how to compile with unused variables](https://intranet.alxswe.com/rltoken/MkOUE1ndq1UAx9Erk-AVbg)
+* [C Programming - Passing Arguments into main](https://www.youtube.com/watch?v=UNkn_oqAZto)
 ###
 ## C++
 ###
