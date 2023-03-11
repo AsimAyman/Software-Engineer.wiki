@@ -31,10 +31,12 @@
        • Functions
        • Pointers
        • Recursion
+       • Static libraries
+       • argc, argv
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
-* [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)]
+* [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)
 * [codingground](https://www.tutorialspoint.com/codingground.htm)
 * [Everything you need to know to start with C.pdf](https://intranet.alxswe.com/rltoken/8zpFqe7xb3eRZGK3WferKg)
 * [“C” Programming Language: Brian Kernighan](https://www.youtube.com/watch?v=de2Hsvxaf8M)
@@ -66,6 +68,7 @@
 * [argc and argv](https://intranet.alxswe.com/rltoken/31aLwv8qsXuiUZrOk9Djqg)
 * [What do argc and argv mean?](https://intranet.alxswe.com/rltoken/A0pzqslB6Z3Y3OV3hJQ6Tw)
 * [C Programming - Passing Arguments into main](https://www.youtube.com/watch?v=UNkn_oqAZto)
+* [How to create Static library and Use it in Linux : Advanced Linux Programming](https://www.youtube.com/watch?v=JU-vwvSH_0g)
 ###
 ## C++
 ###
