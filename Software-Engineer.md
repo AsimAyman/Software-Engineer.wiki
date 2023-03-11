@@ -69,6 +69,8 @@
 * [What do argc and argv mean?](https://intranet.alxswe.com/rltoken/A0pzqslB6Z3Y3OV3hJQ6Tw)
 * [C Programming - Passing Arguments into main](https://www.youtube.com/watch?v=UNkn_oqAZto)
 * [How to create Static library and Use it in Linux : Advanced Linux Programming](https://www.youtube.com/watch?v=JU-vwvSH_0g)
+* [What is difference between Dynamic and Static library(Static and Dynamic linking)](youtube.com/watch?v=eW5he5uFBNM&t=2s)
+* [C static libraries](https://docencia.ac.upc.edu/FIB/USO/Bibliografia/unix-c-libraries.html#libraries)
 ###
 ## C++
 ###
