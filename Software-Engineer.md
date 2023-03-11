@@ -1,5 +1,5 @@
 ## Shell 
-*[Arabic playlist](https://www.youtube.com/watch?v=MfJUKc11Nqg&list=PLLHk9TDJK7kqX8OpOLMIR8U5to6EJNlJd)
+* [Arabic playlist](https://www.youtube.com/watch?v=MfJUKc11Nqg&list=PLLHk9TDJK7kqX8OpOLMIR8U5to6EJNlJd)
 * [IO](http://linuxcommand.org/lc3_lts0070.php)
 ## Software Configuration Management:
  SWCM is the Heart of Your SDLC
