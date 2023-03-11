@@ -9,6 +9,8 @@
 * ![image](https://user-images.githubusercontent.com/83433950/216155210-bbf241ce-0d4b-4436-9aa2-12517bc82032.png) ![image](https://user-images.githubusercontent.com/83433950/216241850-89609f41-64bf-4c26-865b-d631441ebbd7.png)
 * [How to configure Git and link GitBash to GitHub account](https://www.youtube.com/watch?v=F1DWB8lJRW8)
 * [github visualizing](https://git-school.github.io/visualizing-git/)
+***
+
 * [github learn with visualizing](https://learngitbranching.js.org/)
 
 ###
@@ -23,6 +25,7 @@
 * [playlist in English](https://www.youtube.com/playlist?list=PLX2044Ew-UVVv31a0-Qn3dA6Sd_-NyA1n)
 * [emacs cheat sheet ](https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf)
 * [Remap the Dreaded Caps Lock Key without Software](https://www.youtube.com/watch?v=PlPoG7MAt_g)
+
 ## vi:
 * [vi video](https://www.youtube.com/watch?v=HUGSdVYr_Ic)
 ***
@@ -69,8 +72,7 @@
 * [What do argc and argv mean?](https://intranet.alxswe.com/rltoken/A0pzqslB6Z3Y3OV3hJQ6Tw)
 * [C Programming - Passing Arguments into main](https://www.youtube.com/watch?v=UNkn_oqAZto)
 * [How to create Static library and Use it in Linux : Advanced Linux Programming](https://www.youtube.com/watch?v=JU-vwvSH_0g)
-* [What is difference between Dynamic and Static library(Static and Dynamic linking)](youtube.com/watch?v=eW5he5uFBNM&t=2s)
-* [C static libraries](https://docencia.ac.upc.edu/FIB/USO/Bibliografia/unix-c-libraries.html#libraries)
+* [What is difference between Dynamic and Static library(Static and Dynamic linking)](https://www.youtube.com/watch?v=eW5he5uFBNM&t=2s)
 ###
 ## C++
 ###
