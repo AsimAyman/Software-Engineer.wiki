@@ -31,7 +31,8 @@
 ***
 ## C
        • Basic
-       • Functions
+       • Variables, if, else, while
+       • Functions, nested loops
        • Pointers
        • Recursion
        • Static libraries
