@@ -78,6 +78,8 @@
 * [What is difference between Dynamic and Static library(Static and Dynamic linking)](https://www.youtube.com/watch?v=eW5he5uFBNM&t=2s)
 * [malloc in c | How does malloc work | Visualizing Pointers in C | Learn Programming in Animated Way](https://www.youtube.com/watch?v=SuBch2MZpZM)
 * [malloc](https://www.youtube.com/watch?v=FRLMOK503sQ)
+* [Data Structures malloc](https://www.youtube.com/watch?v=Xlzmwp5HofM)
+* [Memory leak | Free() | Double free in C | Visualizing Pointers in C | Programming in Animated Way](https://www.youtube.com/watch?v=LNoeAU25uy4&t=5s)
 ###
 ## C++
 ###
