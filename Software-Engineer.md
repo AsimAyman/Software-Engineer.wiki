@@ -80,6 +80,9 @@
 * [malloc](https://www.youtube.com/watch?v=FRLMOK503sQ)
 * [Data Structures malloc](https://www.youtube.com/watch?v=Xlzmwp5HofM)
 * [Memory leak | Free() | Double free in C | Visualizing Pointers in C | Programming in Animated Way](https://www.youtube.com/watch?v=LNoeAU25uy4&t=5s)
+* [String In Char Array VS. Pointer To String Literal | C Programming Tutorial](https://www.youtube.com/watch?v=Qp3WatLL_Hc)
+* [0x0a - malloc & free - quick overview.pdf](https://intranet.alxswe.com/rltoken/7q6RmWq86XkUhvmlhrg9bg)
+* [Dynamic memory allocation in C - malloc calloc realloc free](https://intranet.alxswe.com/rltoken/pfGb2oVIYLO_1a8jtFGQYw) (stop at 6:50)
 ###
 ## C++
 ###
