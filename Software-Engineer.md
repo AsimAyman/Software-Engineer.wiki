@@ -37,11 +37,13 @@
        • Recursion
        • Static libraries
        • argc, argv
+       • Automatic and dynamic allocation, malloc, and free
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
 * [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)
 * [codingground](https://www.tutorialspoint.com/codingground.htm)
+* [Learn C Programming in Animated Way](https://www.youtube.com/playlist?list=PLhb7SOmGNUc5oQfFU2EbR7lNxU5sBA8fc)
 * [Everything you need to know to start with C.pdf](https://intranet.alxswe.com/rltoken/8zpFqe7xb3eRZGK3WferKg)
 * [“C” Programming Language: Brian Kernighan](https://www.youtube.com/watch?v=de2Hsvxaf8M)
 * [Compiler, Assemble](https://www.youtube.com/watch?v=sv1Bpk4sBfI)
@@ -74,6 +76,8 @@
 * [C Programming - Passing Arguments into main](https://www.youtube.com/watch?v=UNkn_oqAZto)
 * [How to create Static library and Use it in Linux : Advanced Linux Programming](https://www.youtube.com/watch?v=JU-vwvSH_0g)
 * [What is difference between Dynamic and Static library(Static and Dynamic linking)](https://www.youtube.com/watch?v=eW5he5uFBNM&t=2s)
+* [malloc in c | How does malloc work | Visualizing Pointers in C | Learn Programming in Animated Way](https://www.youtube.com/watch?v=SuBch2MZpZM)
+* [malloc](https://www.youtube.com/watch?v=FRLMOK503sQ)
 ###
 ## C++
 ###
