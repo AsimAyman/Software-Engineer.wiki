@@ -96,4 +96,14 @@
 * [Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, etc)](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS)
 * [Middle School Math](https://www.youtube.com/watch?v=fes92vSBTg4&list=PLmdFyQYShrjfi7EeDyHxr0jhoPXEOlFX0&index=1)
 * [Handbook_Of_Discrete_And_Combinatorial_Mathematics_Kenneth_rosen](file:///C:/Users/A/AppData/Local/Microsoft/Windows/INetCache/IE/4RA8M2CL/Handbook_Of_Discrete_And_Combinatorial_Mathematics_Kenneth_rosen[1].pdf)
-       
+### 
+## JAVA
+    • Fundamentals
+    • Selection
+    • Repetition
+    • Methods 
+    • Strings
+    • Array
+    • Classes and Objects
+
+* [Fundamentals of Java Programs Book](https://drive.google.com/file/d/1yr1Ec10XkSkKVp4vIyvezbvBnJ6DL51w/view)
