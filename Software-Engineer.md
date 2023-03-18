@@ -33,6 +33,7 @@
        • Basic
        • Variables, if, else, while
        • Functions, nested loops
+       • Debugging
        • Pointers
        • Recursion
        • Static libraries
@@ -69,6 +70,15 @@
 * [Logical operators](https://intranet.alxswe.com/rltoken/TaX_y6ll4cRfxCrxG8ZuNQ)
 * [while loop in C](https://intranet.alxswe.com/rltoken/mwx2_bj3gIFEgCqdwdTp4w)
 * [While loop](https://intranet.alxswe.com/rltoken/MW4Ob-6JLWt7Zn6vZ0EsBw)
+* [Nested while loops](https://intranet.alxswe.com/rltoken/_4aLZ5nW24njUT2VbSZdQQ)
+* [C - Functions](https://intranet.alxswe.com/rltoken/Vg1zzzrxLhPh71405uggSg)
+* [Learning to Program in C (Part 06)](https://intranet.alxswe.com/rltoken/jveXtnJII2S0z7a06c7-JA) (stop at 14:00)
+* [What is the purpose of a function prototype?](https://intranet.alxswe.com/rltoken/XZ--UJZO76ZoUWNA9bTmbg)
+* [C - Header Files](https://intranet.alxswe.com/rltoken/AS8JW4ObD5gmyX2mgtqV0A)
+* [Understanding Header Files in C](https://www.youtube.com/watch?v=oe11Dhw9dOg)
+* [Header files and libraries (Kevin Lynch)](https://www.youtube.com/watch?v=5UMHbzZGQuE&t=505s)
+* [Debugging](https://intranet.alxswe.com/rltoken/faGcpiJiejHH6GhqpmbhUw)
+* [Rubber Duck Debugging](https://intranet.alxswe.com/rltoken/RaecqJBNkmZ92vLMpNDuGg)
 * [How to Pass Command Line Arguments using Visual Studio](https://www.youtube.com/watch?v=O5nJJwSXLCc)
 * [Arguments to main](https://intranet.alxswe.com/rltoken/Jip_nI4tv2ybQZ-jV3fqJg)
 * [argc and argv](https://intranet.alxswe.com/rltoken/31aLwv8qsXuiUZrOk9Djqg)
