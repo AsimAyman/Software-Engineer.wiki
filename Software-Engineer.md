@@ -39,6 +39,7 @@
        • Static libraries
        • argc, argv
        • Automatic and dynamic allocation, malloc, and free
+       • Function pointers
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
