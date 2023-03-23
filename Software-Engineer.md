@@ -40,6 +40,7 @@
        • argc, argv
        • Automatic and dynamic allocation, malloc, and free
        • Function pointers
+       • Variadic functions
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
@@ -94,6 +95,7 @@
 * [String In Char Array VS. Pointer To String Literal | C Programming Tutorial](https://www.youtube.com/watch?v=Qp3WatLL_Hc)
 * [0x0a - malloc & free - quick overview.pdf](https://intranet.alxswe.com/rltoken/7q6RmWq86XkUhvmlhrg9bg)
 * [Dynamic memory allocation in C - malloc calloc realloc free](https://intranet.alxswe.com/rltoken/pfGb2oVIYLO_1a8jtFGQYw) (stop at 6:50)
+* [Function types in Arabic ( MACROS ) ( INLINE ) ( VARIADIC )](https://www.youtube.com/watch?v=3kbBndo2Ye8)
 ###
 ## C++
 ###
