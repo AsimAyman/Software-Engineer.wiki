@@ -44,6 +44,8 @@
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
+       • C - Bit manipulation
+
 * [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)
 * [codingground](https://www.tutorialspoint.com/codingground.htm)
 * [Learn C Programming in Animated Way](https://www.youtube.com/playlist?list=PLhb7SOmGNUc5oQfFU2EbR7lNxU5sBA8fc)
@@ -103,6 +105,8 @@
 * [0x0a - malloc & free - quick overview.pdf](https://intranet.alxswe.com/rltoken/7q6RmWq86XkUhvmlhrg9bg)
 * [Dynamic memory allocation in C - malloc calloc realloc free](https://intranet.alxswe.com/rltoken/pfGb2oVIYLO_1a8jtFGQYw) (stop at 6:50)
 * [Function types in Arabic ( MACROS ) ( INLINE ) ( VARIADIC )](https://www.youtube.com/watch?v=3kbBndo2Ye8)
+* [Bitwise Operators in C - Arabic](Bitwise Operators in C - Arabic)
+* [Bitwise Operators in C - Part 2 - Arabic](https://www.youtube.com/watch?v=yEARe4jckwg)
 ###
 ## C++
 ###
