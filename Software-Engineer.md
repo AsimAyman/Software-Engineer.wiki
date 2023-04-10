@@ -44,7 +44,8 @@
        • Data Structures
                 o Singly Linked Lists
                 o Arrays
-       • C - Bit manipulation
+       • Bit manipulation
+       • File I/O
 
 * [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)
 * [codingground](https://www.tutorialspoint.com/codingground.htm)
@@ -107,6 +108,9 @@
 * [Function types in Arabic ( MACROS ) ( INLINE ) ( VARIADIC )](https://www.youtube.com/watch?v=3kbBndo2Ye8)
 * [Bitwise Operators in C - Arabic](Bitwise Operators in C - Arabic)
 * [Bitwise Operators in C - Part 2 - Arabic](https://www.youtube.com/watch?v=yEARe4jckwg)
+* [File descriptors](https://intranet.alxswe.com/rltoken/Duva-9Fjyskt39R__Nnazg)
+* [C Programming in Linux Tutorial #024 - open() read() write() Functions](https://intranet.alxswe.com/rltoken/x05veqiLPSxXmJf9zTtCkQ)
+* [C Programming in Linux Tutorial #025 - open() read() write() Functions](https://www.youtube.com/watch?v=gqlAmSqq6Tw)
 ###
 ## C++
 ###
@@ -120,6 +124,7 @@
 * [Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, etc)](https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS)
 * [Middle School Math](https://www.youtube.com/watch?v=fes92vSBTg4&list=PLmdFyQYShrjfi7EeDyHxr0jhoPXEOlFX0&index=1)
 * [Handbook_Of_Discrete_And_Combinatorial_Mathematics_Kenneth_rosen](file:///C:/Users/A/AppData/Local/Microsoft/Windows/INetCache/IE/4RA8M2CL/Handbook_Of_Discrete_And_Combinatorial_Mathematics_Kenneth_rosen[1].pdf)
+
 ### 
 ## JAVA
     • Fundamentals
