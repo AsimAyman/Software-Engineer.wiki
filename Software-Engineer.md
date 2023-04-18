@@ -46,20 +46,26 @@
                 o Arrays
        • Bit manipulation
        • File I/O
-
-* [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)
-* [codingground](https://www.tutorialspoint.com/codingground.htm)
-* [Learn C Programming in Animated Way](https://www.youtube.com/playlist?list=PLhb7SOmGNUc5oQfFU2EbR7lNxU5sBA8fc)
 * [Everything you need to know to start with C.pdf](https://intranet.alxswe.com/rltoken/8zpFqe7xb3eRZGK3WferKg)
 * [“C” Programming Language: Brian Kernighan](https://www.youtube.com/watch?v=de2Hsvxaf8M)
 * [Compiler, Assemble](https://www.youtube.com/watch?v=sv1Bpk4sBfI)
 * [interpreter vs compiler](https://www.youtube.com/watch?v=3iLUls6Z_tw)
 * [Why C Programming Is Awesome](https://www.youtube.com/watch?v=smGalmxPVYc)
-* [Learning to Program in C](https://www.youtube.com/watch?v=rk2fK2IIiiQ&list=PLkB3phqR3X40reMCBYSoNUPbDvM4kybMs)
 * [Compiling, assembling, and linking](https://www.youtube.com/watch?v=N2y6csonII4)
 * [Understanding C program Compilation Process](https://www.youtube.com/watch?v=VDslRumKvRA)
 * [Why is C language more efficient](http://harmful.cat-v.org/software/c++/linus)
 * [Linus Torvalds on C vs. C++](https://intranet.alxswe.com/rltoken/JrokM8Pk6bd9wPqQvEfSAA) 
+* [How to work with GCC | Compilation process and GCC | Compilation and Linking](https://www.youtube.com/watch?v=Qn-PrsAKcco)
+* [The puts function in C](https://www.youtube.com/watch?v=UfnP6esxTP4&t=80s)
+
+* [Betty Coding Style](https://intranet.alxswe.com/rltoken/Iu2Vb1CbDPMHuDJG1iILKA)
+* [codingground](https://www.tutorialspoint.com/codingground.htm)
+* [Learn C Programming in Animated Way](https://www.youtube.com/playlist?list=PLhb7SOmGNUc5oQfFU2EbR7lNxU5sBA8fc)
+* [Learning to Program in C](https://www.youtube.com/watch?v=rk2fK2IIiiQ&list=PLkB3phqR3X40reMCBYSoNUPbDvM4kybMs)
+* [How to work with GCC | Compilation process and GCC | Compilation and Linking](https://www.youtube.com/watch?v=Qn-PrsAKcco)
+
+
+
 * [Recursion, introduction](https://intranet.alxswe.com/rltoken/dzZB83Hm3lO7dScjhebAxw)
 * [What on Earth is Recursion?](https://intranet.alxswe.com/rltoken/xYjKl3024oN58Bi_621_vQ)
 * [C - Recursion](https://intranet.alxswe.com/rltoken/u4ojc5CZpf4qiuQvmXCiOA)
