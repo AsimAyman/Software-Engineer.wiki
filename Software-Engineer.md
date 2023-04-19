@@ -63,17 +63,17 @@
 * [Learn C Programming in Animated Way](https://www.youtube.com/playlist?list=PLhb7SOmGNUc5oQfFU2EbR7lNxU5sBA8fc)
 * [Learning to Program in C](https://www.youtube.com/watch?v=rk2fK2IIiiQ&list=PLkB3phqR3X40reMCBYSoNUPbDvM4kybMs)
 * [How to work with GCC | Compilation process and GCC | Compilation and Linking](https://www.youtube.com/watch?v=Qn-PrsAKcco)
-
-
+* [Keywords and identifiers](https://intranet.alxswe.com/rltoken/58ThnAAxwJv5s_ceKMMPhw)
+* [Reals](https://publications.gbdirect.co.uk/c_book/chapter2/real_types.html)
+* [integers](https://intranet.alxswe.com/rltoken/2sXkmDiD7BF7pNIOxMQWFA)
 
 * [Recursion, introduction](https://intranet.alxswe.com/rltoken/dzZB83Hm3lO7dScjhebAxw)
 * [What on Earth is Recursion?](https://intranet.alxswe.com/rltoken/xYjKl3024oN58Bi_621_vQ)
 * [C - Recursion](https://intranet.alxswe.com/rltoken/u4ojc5CZpf4qiuQvmXCiOA)
 * [C Programming Tutorial 85, Recursion pt.1](https://intranet.alxswe.com/rltoken/Wv-wffgpXelN9ZTrbmiOyA)
 * [C Programming Tutorial 86, Recursion pt.2](https://intranet.alxswe.com/rltoken/7GVdI-KT-M1vOIzwEjSahQ)
-* [Keywords and identifiers](https://intranet.alxswe.com/rltoken/58ThnAAxwJv5s_ceKMMPhw)
-* [Reals](https://publications.gbdirect.co.uk/c_book/chapter2/real_types.html)
-* [integers](https://intranet.alxswe.com/rltoken/2sXkmDiD7BF7pNIOxMQWFA)
+
+
 * [Arithmetic Operators in C](https://intranet.alxswe.com/rltoken/S-b9MN2iELhSEwCI093Vzw)
 * [If statements in C](https://intranet.alxswe.com/rltoken/usvxrTB3ko5kGTq48p5fSA)
 * [if…else statement](https://intranet.alxswe.com/rltoken/CU6mSX1qdZKOhDEgmToUGA)
