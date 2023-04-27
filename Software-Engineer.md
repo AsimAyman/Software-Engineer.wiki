@@ -145,3 +145,5 @@
 ###
 ## WordPress
 [Blogger or Wordpress or Joomla](https://www.youtube.com/watch?v=DuPT2za4AqY)
+[WordPress](https://www.youtube.com/watch?v=Bm40GnHtpIs&list=PLt1JGE7mvd_-QQ9gGtGHa3jTZ9M2Cr3yYhttps://www.youtube.com/watch?v=Bm40GnHtpIs&list=PLt1JGE7mvd_-QQ9gGtGHa3jTZ9M2Cr3yY)
+[Mastering WordPress in Arabic](https://www.youtube.com/watch?v=ctEAYHFcbHk&list=PLDoPjvoNmBAwCNR-UIRft5YuVlZKrYh20)
