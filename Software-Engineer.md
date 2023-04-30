@@ -72,15 +72,6 @@
 * [Logical operators](https://intranet.alxswe.com/rltoken/TaX_y6ll4cRfxCrxG8ZuNQ)
 * [while loop in C](https://intranet.alxswe.com/rltoken/mwx2_bj3gIFEgCqdwdTp4w)
 * [While loop](https://intranet.alxswe.com/rltoken/MW4Ob-6JLWt7Zn6vZ0EsBw)
-
-* [Recursion, introduction](https://intranet.alxswe.com/rltoken/dzZB83Hm3lO7dScjhebAxw)
-* [What on Earth is Recursion?](https://intranet.alxswe.com/rltoken/xYjKl3024oN58Bi_621_vQ)
-* [C - Recursion](https://intranet.alxswe.com/rltoken/u4ojc5CZpf4qiuQvmXCiOA)
-* [C Programming Tutorial 85, Recursion pt.1](https://intranet.alxswe.com/rltoken/Wv-wffgpXelN9ZTrbmiOyA)
-* [C Programming Tutorial 86, Recursion pt.2](https://intranet.alxswe.com/rltoken/7GVdI-KT-M1vOIzwEjSahQ)
-
-
-
 * [Nested while loops](https://intranet.alxswe.com/rltoken/_4aLZ5nW24njUT2VbSZdQQ)
 * [C - Functions](https://intranet.alxswe.com/rltoken/Vg1zzzrxLhPh71405uggSg)
 * [Learning to Program in C (Part 06)](https://intranet.alxswe.com/rltoken/jveXtnJII2S0z7a06c7-JA) (stop at 14:00)
@@ -88,8 +79,16 @@
 * [C - Header Files](https://intranet.alxswe.com/rltoken/AS8JW4ObD5gmyX2mgtqV0A)
 * [Understanding Header Files in C](https://www.youtube.com/watch?v=oe11Dhw9dOg)
 * [Header files and libraries (Kevin Lynch)](https://www.youtube.com/watch?v=5UMHbzZGQuE&t=505s)
+
 * [Debugging](https://intranet.alxswe.com/rltoken/faGcpiJiejHH6GhqpmbhUw)
 * [Rubber Duck Debugging](https://intranet.alxswe.com/rltoken/RaecqJBNkmZ92vLMpNDuGg)
+
+* [Recursion, introduction](https://intranet.alxswe.com/rltoken/dzZB83Hm3lO7dScjhebAxw)
+* [What on Earth is Recursion?](https://intranet.alxswe.com/rltoken/xYjKl3024oN58Bi_621_vQ)
+* [C - Recursion](https://intranet.alxswe.com/rltoken/u4ojc5CZpf4qiuQvmXCiOA)
+* [C Programming Tutorial 85, Recursion pt.1](https://intranet.alxswe.com/rltoken/Wv-wffgpXelN9ZTrbmiOyA)
+* [C Programming Tutorial 86, Recursion pt.2](https://intranet.alxswe.com/rltoken/7GVdI-KT-M1vOIzwEjSahQ)
+
 * [Pointers in c | Visualizing Pointers in ](https://www.youtube.com/playlist?list=PLhb7SOmGNUc4EBVjd7x5TiEyOKXt71whE)
 * [Pointers and arrays](https://intranet.alxswe.com/concepts/60)
 * [Data Structures](https://intranet.alxswe.com/concepts/120)
