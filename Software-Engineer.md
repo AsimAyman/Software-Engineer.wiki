@@ -156,3 +156,6 @@
 * [Gantt chart](https://www.youtube.com/watch?v=DP1cnuZqkQ4)
 * [Advantages and Disadvantages of Using Bar (Gantt) Charts - Construction Scheduling]
 * [Dummy Activities in Project Network](https://www.youtube.com/watch?v=-RN6KfqrZmY)
+### 
+## chocolatey
+* [Windows Package Manager | Chocolatey](youtube.com/watch?v=mQI8OWeTpRo)
