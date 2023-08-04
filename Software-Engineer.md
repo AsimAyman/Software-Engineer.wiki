@@ -112,7 +112,7 @@
 * [0x0a - malloc & free - quick overview.pdf](https://intranet.alxswe.com/rltoken/7q6RmWq86XkUhvmlhrg9bg)
 * [Dynamic memory allocation in C - malloc calloc realloc free](https://intranet.alxswe.com/rltoken/pfGb2oVIYLO_1a8jtFGQYw) (stop at 6:50)
 * [Function types in Arabic ( MACROS ) ( INLINE ) ( VARIADIC )](https://www.youtube.com/watch?v=3kbBndo2Ye8)
-* [Bitwise Operators in C - Arabic](Bitwise Operators in C - Arabic)
+* [Bitwise Operators in C - Arabic](https://www.youtube.com/watch?v=3UR5D3XZtPE)
 * [Bitwise Operators in C - Part 2 - Arabic](https://www.youtube.com/watch?v=yEARe4jckwg)
 * [File descriptors](https://intranet.alxswe.com/rltoken/Duva-9Fjyskt39R__Nnazg)
 * [C Programming in Linux Tutorial #024 - open() read() write() Functions](https://intranet.alxswe.com/rltoken/x05veqiLPSxXmJf9zTtCkQ)
