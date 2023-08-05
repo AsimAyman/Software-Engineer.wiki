@@ -9,6 +9,7 @@
 * ![image](https://user-images.githubusercontent.com/83433950/216155210-bbf241ce-0d4b-4436-9aa2-12517bc82032.png) ![image](https://user-images.githubusercontent.com/83433950/216241850-89609f41-64bf-4c26-865b-d631441ebbd7.png)
 * [How to configure Git and link GitBash to GitHub account](https://www.youtube.com/watch?v=F1DWB8lJRW8)
 * [github visualizing](https://git-school.github.io/visualizing-git/)
+* [Support for password authentication was removed Github Fixed using Token (August 13, 2021) - Linux](https://www.youtube.com/watch?v=ytSoabxSQ6E)
 ***
 
 * [github learn with visualizing](https://learngitbranching.js.org/)
