@@ -1,9 +1,25 @@
 ### Discrete Mathematics
-     • The Foundation: Logic and Proofs
+    • The Foundation: Logic and Proofs
 > * Into to propositional Logic 
 > * Compound Propositions
 > * Application of Propositional logic
+ > > > * Translating English Sentences 
+ > > > * Logic Circuits
 > * propositional Equivalences
+> > > * Identity laws
+> > > * Domination laws
+> > > * Idempotent laws
+> > > * Double negation laws
+> > > * Idempotent laws
+> > > * Double Negation laws
+> > > * Commutative laws
+> > > * Associative laws
+> > > * Distributive laws 
+> > > * De Morgan's laws
+> > > * Absorption laws
+> > > * Negation laws
+> > > * Logical Equivalence with conditional statements
+> > > * Logical Equivalence with biconditional statements
 > * Predicates and Quantifiers
 > * Arguments
 > * Proofs Techniques
