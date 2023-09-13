@@ -22,6 +22,8 @@
 > > > * Logical Equivalence with biconditional statements
 > * Predicates and Quantifiers
 > > > * Negating Quantified Expression
+> > > * Precedence of Quantifiers
+> > > * Logical Equivalence involving Quantifiers
 > * Arguments
 > * Proofs Techniques
 ***
