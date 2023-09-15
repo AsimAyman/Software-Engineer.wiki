@@ -25,6 +25,9 @@
 > > > * Precedence of Quantifiers
 > > > * Logical Equivalence involving Quantifiers
 > * Arguments
+>>> * Valid Arguments
+>>> * Rules of Inference
+>>> * Rules of Inference for Quantified Statements
 > * Proofs Techniques
 ***
 
