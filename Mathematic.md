@@ -1,5 +1,5 @@
 ### Discrete Mathematics
-    • The Foundation: Logic and Proofs
+    •ch1 The Foundation: Logic and Proofs
 > * Into to propositional Logic 
 > * Compound Propositions
 > * Application of Propositional logic
@@ -29,7 +29,14 @@
 >>> * Rules of Inference
 >>> * Rules of Inference for Quantified Statements
 > * Proofs Techniques
+
 ***
+    •ch2 Basic Structures: 
+* Sets
+* Functions
+* Sequences, and summations
+* Matrices
+
 
 
  
