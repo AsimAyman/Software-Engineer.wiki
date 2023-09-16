@@ -1,3 +1,4 @@
+## - import & modules
 # Res:
 >* [The Python Tutorial](https://intranet.alxswe.com/rltoken/Fl7kjKxXgkbmX5P0-4k4tQ)
 >* [Python Programming: An Introduction to Computer Science 3rd edition](https://intranet.alxswe.com/rltoken/NHlaFZoFcYtZHVMj1ncXmw)
@@ -17,3 +18,4 @@
 * [explanation of Zen code](https://io.hsoub.com/programming/72690-%D8%B4%D8%B1%D8%AD-%D9%81%D9%84%D8%B3%D9%81%D8%A9-the-zen-of-python-%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB)
 * [packeges](https://pypi.org/)
 * [moduels](https://docs.python.org/3/py-modindex.html)
+* [Command line arguments](https://intranet.alxswe.com/rltoken/5e3TphtJ6WSVkWsdd2eX_A)
