@@ -29,7 +29,8 @@
 >>> * Rules of Inference
 >>> * Rules of Inference for Quantified Statements
 > * Proofs Techniques
-
+>>> * Direct Proof
+>>> * Indirect proof (contraposition, contradiction)
 ***
     •ch2 Basic Structures: 
 * Sets
