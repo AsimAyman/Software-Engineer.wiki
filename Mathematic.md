@@ -43,6 +43,7 @@
 > * Set Operations
 
 * Functions
+> * One-to-one (injection) , Onto(surjection), One-to-one correspondence (bijection)
 * Sequences, and summations
 * Matrices
 
