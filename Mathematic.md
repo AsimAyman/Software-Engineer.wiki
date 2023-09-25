@@ -41,15 +41,25 @@
 > * Ordered n-tuple
 > * Cartesian Products
 > * Set Operations
-
 * Functions
 > * One-to-one (injection) , Onto(surjection), One-to-one correspondence (bijection)
 * Sequences, and summations
 > * Geometric, Arithmetic, Fibonacci 
 * Matrices
+> * Matrix Arithmetic (Sum., Multiplication)
+> * Identity Matrix 
+> * Power of Square matrices
+> * Transpose of A
+> * Symmetric 
+> * Zero one matrices (meet, join) 
 
 
-
+    •ch3 Algorithms:
+> * Concept of Algorithms
+> * Searching Algorithms
+> * Sporting
+> * The Growth of functions
+> * complexity of Algorithms
  
 
 - [discrete Mathematics and its applications Kenneth H.Rosen](https://www.dropbox.com/s/cyk2p4mezkxm0hk/Ishak.rar?dl=0)
