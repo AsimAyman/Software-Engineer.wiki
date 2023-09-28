@@ -52,11 +52,11 @@
 > * Transpose of A
 > * Symmetric 
 > * Zero one matrices (meet, join) 
-
+ 
 
     •ch3 Algorithms:
 > * Concept of Algorithms
-> * Searching Algorithms
+> * Searching Algorithms (Linear Search,
 > * Sporting
 > * The Growth of functions
 > * complexity of Algorithms
