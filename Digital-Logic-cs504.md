@@ -1,0 +1,1 @@
+[syllables summary](https://m-ashmawy.notion.site/CS-504-dc668fb613c04f86bc8c2c941bc35aee?pvs=4)
