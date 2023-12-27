@@ -10,9 +10,7 @@
 
 ### ch6 Deadlock and Starvation
 * Reusable resources Vs consumable resources
-
 * Conditions for deadlock (Mutual exclusion, Hold & wait, No Preemption, circular wait)
-
 * Approaches exist for dealing with deadlock
 > 1. Prevent (Direct and Indirect)
 
