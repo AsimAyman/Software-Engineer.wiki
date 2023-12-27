@@ -1,4 +1,14 @@
-### Concurrency: Deadlock and Starvation
+### ch5 Concurrency(Mutual Exclusion) and Synchronization
+* Concurrency includes various design issues:(communication, synchronization, sharing and competing for a resource, and allocating processor time.
+* Multiprogramming, Multiprocessing, Distributed Processing,
+* Interleaving Vs Overlapping
+* OS concerns about concurrency (tracking Processes, Allocate and de-allocate resources, Protect the data and the physical resources, Functioning-Time independence)
+* Competition between Processes for Resources(solve: the mutual exclusion)
+* Control problem caused by mutual exclusion(Deadlock, Starvation)
+* Requirements of Mutual Exclusion:
+* Semaphore 
+
+### ch6 Deadlock and Starvation
 * Reusable resources Vs consumable resources
 
 * Conditions for deadlock (Mutual exclusion, Hold & wait, No Preemption, circular wait)
