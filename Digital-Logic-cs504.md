@@ -9,4 +9,4 @@
 [4 Bit Parallel Adder using Full Adders](https://www.youtube.com/watch?v=NO7Gt8IDSGA)
 
 
-Half Subtractor](https://www.youtube.com/watch?v=SV4VTYWxKV4)
+[Half Subtractor](https://www.youtube.com/watch?v=SV4VTYWxKV4)
