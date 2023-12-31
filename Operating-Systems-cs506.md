@@ -18,6 +18,7 @@
 
 > 3. detect
 
+### ch7 Memory Management
 
 [CS506 (All lectures).pdf](https://github.com/AsimAyman/Software-Engineer/files/13692532/CS506.All.lectures.pdf)
 
