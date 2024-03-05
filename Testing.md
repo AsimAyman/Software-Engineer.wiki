@@ -1,0 +1,1 @@
+[Istqb Ch1](https://video.udacity-data.com/topher/2022/January/61f7c07a_chapter-1/chapter-1.pdf)
