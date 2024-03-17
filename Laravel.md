@@ -1,0 +1,1 @@
+[How to Install Laravel on Windows 11 for Beginners](https://www.youtube.com/watch?v=FC7JQItVqzM)
